@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Training Registration Form</title>
+  </head>
+  <body>
+    <h2 align="center">Training Registration Form</h2>
+
+    <form action="#" method="post">
+      <table align="center" cellpadding="10" >
+        <tr>
+          <td>
+            <label for="password">Enter The Password:</label>
+          </td>
+          <td>
+            <input type="password" id="password" name="password" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="surname">Enter The Surname:</label>
+          </td>
+          <td>
+            <input type="text" id="surname" name="surname" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="address">Address:</label>
+          </td>
+          <td>
+            <textarea id="address" name="address" rows="4" cols="30"></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label>Select the training programs attended:</label>
+          </td>
+          <td>
+            <input type="checkbox" id="cobol" name="programs" value="COBOL" />
+            <label for="cobol">COBOL</label>
+
+            <input type="checkbox" id="idms" name="programs" value="IDMS" />
+            <label for="idms">IDMS</label>
+
+            <input type="checkbox" id="java" name="programs" value="JAVA" />
+            <label for="java">JAVA</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label>Select the group you belong to:</label>
+          </td>
+          <td>
+            <input type="radio" id="group1" name="group" value="Group 1" />
+            <label for="group1">Group 1</label>
+
+            <input type="radio" id="group2" name="group" value="Group 2" />
+            <label for="group2">Group 2</label>
+
+            <input type="radio" id="group3" name="group" value="Group 3" />
+            <label for="group3">Group 3</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="training"
+              >Which training program would you like to attend?</label
+            >
+          </td>
+          <td>
+            <select id="training" name="training">
+              <option value="">Select Program</option>
+              <option value="Java">Java</option>
+              <option value="COBOL">COBOL</option>
+              <option value="IDMS">IDMS</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label for="file">Upload File:</label>
+          </td>
+          <td>
+            <input type="file" id="file" name="file" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <button type="button">Exit</button>
+
+            <button type="submit">Save</button>
+
+            <button type="reset">Reset</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

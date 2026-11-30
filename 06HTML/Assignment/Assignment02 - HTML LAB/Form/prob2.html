@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Information Form</title>
+</head>
+<body>
+
+    <form action="mailto:empinfo@capgemini.com" method="post" enctype="text/plain">
+
+        <table align="left" cellpadding="10" >
+
+            <tr>
+                <td><label for="name">Name</label></td>
+                <td>:</td>
+                <td>
+                    <input type="text" name="name" id="name" maxlength="20" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="code">Employee Code</label></td>
+                <td>:</td>
+                <td>
+                    <input type="text" name="code" id="code" maxlength="4" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Department</td>
+                <td>:</td>
+                <td>
+                    <input type="radio" name="dept" id="admin" value="Admin">
+                    <label for="admin">Admin</label>
+                    <br>
+
+                    <input type="radio" name="dept" id="accounts" value="Accounts">
+                    <label for="accounts">Accounts</label>
+                    <br>
+
+                    <input type="radio" name="dept" id="hr" value="HR">
+                    <label for="hr">HR</label>
+                    <br>
+
+                    <input type="radio" name="dept" id="technical" value="Technical">
+                    <label for="technical">Technical</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="doj">Date of Join</label></td>
+                <td>:</td>
+                <td>
+                    <input type="text" name="doj" id="doj"
+                           placeholder="dd/mm/yyyy" maxlength="10">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="address">Address</label></td>
+                <td>:</td>
+                <td>
+                    <textarea name="address" id="address" rows="4" cols="25"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Training programs attended</td>
+                <td>:</td>
+                <td>
+                    <input type="checkbox" name="attended" id="java" value="Java">
+                    <label for="java">Java</label>
+                    <br>
+
+                    <input type="checkbox" name="attended" id="python" value="Python">
+                    <label for="python">Python</label>
+                    <br>
+
+                    <input type="checkbox" name="attended" id="sql" value="SQL">
+                    <label for="sql">SQL</label>
+                    <br>
+
+                    <input type="checkbox" name="attended" id="html" value="HTML">
+                    <label for="html">HTML</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="training">Training programs need to attend</label>
+                </td>
+                <td>:</td>
+                <td>
+                    <select name="training" id="training">
+                        <option value="">Select Training</option>
+                        <option value="Java">Java</option>
+                        <option value="Python">Python</option>
+                        <option value="SQL">SQL</option>
+                        <option value="HTML">HTML</option>
+                        <option value="JavaScript">JavaScript</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3" align="center">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>

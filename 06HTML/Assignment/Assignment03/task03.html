@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Registration Form Using Table in HTML</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #ffffff;
+        margin: 15px;
+      }
+      h2 {
+        text-align: center;
+        color: #2b2170;
+        text-decoration: underline;
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+      form {
+        background-color: #f44336;
+        color: #ffffff;
+        width: fit-content;
+        margin: 0 auto;
+        padding: 15px 20px;
+        border: 2px dashed #000000;
+        font-size: 13px;
+        font-weight: bold;
+        border-radius: 20px;
+      }
+      td {
+        padding: 8px 10px;
+        vertical-align: top;
+      }
+
+      .btn-box input {
+        width: 95px;
+        padding: 5px;
+        border: none;
+        background-color: #ffffff;
+        cursor: pointer;
+        margin: 0 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Student Registration Form Using Table in HTML</h2>
+
+    <form action="#" method="post">
+      <table>
+        <tr>
+          <td>First Name</td>
+          <td>
+            <input
+              type="text"
+              name="first_name"
+              placeholder="Ghanendra"
+              maxlength="50"
+            />
+            (Max 50 Characters Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>Last Name</td>
+          <td>
+            <input
+              type="text"
+              name="last_name"
+              placeholder="Yadav"
+              maxlength="50"
+            />
+            (Max 50 Characters Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>Email ID</td>
+          <td>
+            <input
+              type="email"
+              name="email"
+              placeholder="yghanendra@gmail.com"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Mobile Number</td>
+          <td>
+            <input
+              type="text"
+              name="mobile"
+              placeholder="7842xxxxxx"
+              maxlength="10"
+            />
+            (10 Digits Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>Gender</td>
+          <td>
+            <input type="radio" name="gender" value="Male" /> Male
+            <input type="radio" name="gender" value="Female" /> Female
+          </td>
+        </tr>
+        <tr>
+          <td>Date of Birth(DOB)</td>
+          <td>
+            <select name="dob_day">
+              <option value="">Day:</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+            <select name="dob_month">
+              <option value="">Month:</option>
+              <option value="Jan">Jan</option>
+              <option value="Feb">Feb</option>
+              <option value="Mar">Mar</option>
+            </select>
+            <select name="dob_year">
+              <option value="">Year:</option>
+              <option value="2004">2004</option>
+              <option value="2005">2005</option>
+              <option value="2006">2006</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Address</td>
+          <td>
+            <textarea name="address"></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td>City</td>
+          <td>
+            <input
+              type="text"
+              name="city"
+              placeholder="Bangalore"
+              maxlength="50"
+            />
+            (Max 50 Characters Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>Pin Code</td>
+          <td>
+            <input
+              type="text"
+              name="pincode"
+              placeholder="560068"
+              maxlength="6"
+            />
+            (Max 6 Numbers Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>State</td>
+          <td>
+            <input
+              type="text"
+              name="state"
+              placeholder="Karnataka"
+              maxlength="50"
+            />
+            (Max 50 Characters Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>Country</td>
+          <td>
+            <input type="text" name="country" placeholder="India" />
+          </td>
+        </tr>
+        <tr>
+          <td>Hobbies</td>
+          <td>
+            <input type="checkbox" name="hobby" value="Drawing" /> Drawing
+            <input type="checkbox" name="hobby" value="Singing" /> Singing
+            <input type="checkbox" name="hobby" value="Dancing" /> Dancing
+            <input type="checkbox" name="hobby" value="Sketching" /> Sketching
+            <br /><br />
+            <input type="checkbox" name="hobby" value="Others" /> Others
+            <input
+              type="text"
+              name="other_hobby"
+              placeholder="Ex- Teaching"
+              maxlength="50"
+            />
+            (Max 50 Characters Allowed)
+          </td>
+        </tr>
+        <tr>
+          <td>Qualification</td>
+          <td>
+            <input type="checkbox" name="qual" value="10th" /> High
+            School(10th)<br />
+            <input type="checkbox" name="qual" value="12th" /> Higher
+            School(12th)<br />
+            <input type="checkbox" name="qual" value="Bachelors" />
+            Graduation(Bachelors)<br />
+            <input type="checkbox" name="qual" value="Masters" /> Post
+            Graduation(Masters)<br />
+            <input type="checkbox" name="qual" value="Phd" /> Phd
+          </td>
+        </tr>
+        <tr>
+          <td>Courses<br />Applied For</td>
+          <td>
+            <input type="radio" name="course" value="BCA" /> BCA(Bachelor of
+            Computer Applications)<br />
+            <input type="radio" name="course" value="B.Com" /> B.Com(Bachelor of
+            Commerce)<br />
+            <input type="radio" name="course" value="B.Sc" /> B.Sc(Bachelor of
+            Science)<br />
+            <input type="radio" name="course" value="BA" /> BA(Bachelor of
+            Arts)<br />
+            <input type="radio" name="course" value="MCA" /> MCA(Master of
+            Computer Applications)<br />
+            <input type="radio" name="course" value="M.Com" /> M.Com(Master of
+            Commerce)<br />
+            <input type="radio" name="course" value="M.Sc" /> M.Sc(Master of
+            Science)<br />
+            <input type="radio" name="course" value="MA" /> MA(Master of Arts)
+          </td>
+        </tr>
+        <tr>
+          <td
+            colspan="2"
+            align="center"
+            class="btn-box"
+            style="padding-top: 15px"
+          >
+            <input type="submit" value="Submit" />
+            <input type="reset" value="Reset" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
