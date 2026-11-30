@@ -1,0 +1,189 @@
+<!-- Assignment 4: Travel Blog Page
+Objective: Create a detailed travel blog page to provide visitors with information about different destinations.
+
+Requirements:
+
+1. Header Section
+- Use an <h1> tag for the blog title, such as "Global Adventures Blog".
+- Add a tagline using the <h2> tag.
+
+
+2. Navigation Bar
+
+- Create navigation links using the <a> tag for:
+- Home
+- Destinations
+- Contact Us
+
+
+3. Featured Section
+- Add a prominent banner image using the <img> tag.
+- Include a caption using the <h3> tag describing the featured destination.
+
+
+4. Destination Sections
+
+Create four destination sections. Each section must contain:
+- An <h2> heading for the destination name.
+- A paragraph describing the destination.
+- An image using the <img> tag.
+- A descriptive alt attribute for each image.
+- A Read More link using the <a> tag to an external website.
+5. Highlight Section
+- Add an <h3> heading for a special destination highlight.
+- Include a larger image of the destination.
+- Write a paragraph explaining what makes the destination unique.
+6. Back to Top
+
+- Add a Back to Top link at the bottom using an anchor and fragment identifier.
+
+7. Footer Section
+
+- Add a footer containing:
+- Contact information.
+- Social media links.
+- Copyright information.
+- A small logo image. -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <style>
+    a {
+      margin: 10px;
+      text-decoration: none;
+    }
+  </style>
+
+  <body>
+    <header style="text-align: center" id="top">
+      <h1>Global Adventure Blog</h1>
+      <h3>
+        <i><q>Adventure Begins Where Comfort Ends.</q></i>
+      </h3>
+    </header>
+
+    <nav style="text-align: center">
+      <a href="">Home</a>
+      <a href="">Destination</a>
+      <a href="">Contact Us</a>
+    </nav>
+
+    <h2>Featured Section</h2>
+    <section>
+      <figure style="text-align: center">
+        <img
+          src="https://i.pinimg.com/1200x/85/62/a8/8562a863b19d2075eb119f1a22044bfe.jpg"
+          alt="No Image Found"
+        />
+        <figcaption>Beautifull Nature</figcaption>
+      </figure>
+    </section>
+    <h2>Destination Section</h2>
+    <section style="text-align: center">
+      <section>
+        <h3>Manali, Himachal Pradesh</h3>
+        <p>
+          A beautiful hill station famous for snow-covered mountains, adventure
+          sports, and peaceful valleys.
+        </p>
+        <img
+          src="https://i.pinimg.com/736x/5b/0a/0f/5b0a0f1b4af4087cb654fd1aaab8e833.jpg"
+          alt=""
+          width="300px"
+        />
+        <br />
+        <a href="">Read More</a>
+      </section>
+      <section>
+        <h3>Goa, India</h3>
+        <p>
+          A popular coastal destination known for golden beaches, nightlife,
+          water sports, and Portuguese architecture.
+        </p>
+        <img
+          src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?&utm_source=chatgpt.com"
+          alt=""
+          width="300px"
+        />
+        <br />
+        <a href="">Read More</a>
+      </section>
+      <section>
+        <h3>Kashmir, India</h3>
+        <p>
+          Known as Paradise on Earth, Kashmir offers stunning landscapes,
+          beautiful lakes, gardens, and snow-covered mountains.
+        </p>
+        <img
+          src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?&utm_source=chatgpt.com"
+          alt=""
+          width="300px"
+        />
+        <br />
+        <a href="">Read More</a>
+      </section>
+      <section>
+        <h3>Jaipur, Rajasthan</h3>
+        <p>
+          The Pink City is famous for royal palaces, historic forts, colorful
+          markets, and beautiful Rajasthani culture.
+        </p>
+        <img
+          src="https://images.unsplash.com/photo-1477587458883-47145ed94245?&utm_source=chatgpt.com"
+          alt=""
+          width="300px"
+        />
+        <br />
+        <a href="">Read More</a>
+      </section>
+    </section>
+
+    <h2>Highlight Section</h2>
+    <section style="text-align: center">
+      <section>
+        <h3>Special Destination</h3>
+        <h4>Las Vegas, Nevada, USA</h4>
+        <img
+          src="https://i.pinimg.com/1200x/ba/6b/b5/ba6bb50133d6898094da34034f3f1e39.jpg"
+          alt=""
+          width="500px"
+        />
+        <p>
+          Las Vegas is famous for its vibrant nightlife, luxurious casinos,
+          world-class entertainment, adult nightlife, shopping, and spectacular
+          hotels. Often called "Sin City", it is a popular destination for
+          adults seeking excitement and entertainment.
+        </p>
+      </section>
+    </section>
+
+    <div><a href="#top">Back To Top</a></div>
+    <hr>
+    <footer style="text-align: center;">
+        <h3>Global Adventure Blog</h3>
+
+        <p>Contact Us: 12345-45678</p>
+
+        <p>Email: info@globaladventure.com</p>
+
+        <p>
+            Follow Us:
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        </p>
+
+        <p>
+            &copy; 2026 Global Adventure Blog.
+            All Rights Reserved.
+        </p>
+        <img src="https://i.pinimg.com/736x/08/21/26/08212680d5516f624c3a3ab04e2b2ebe.jpg" alt="" width="200px" style="border-radius: 100%;">
+
+    </footer>
+  </body>
+</html>
