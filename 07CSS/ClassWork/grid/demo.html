@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Demo</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background: #f1f5f9;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* PARENT / GRID CONTAINER */
+
+        .container {
+            display: grid;
+
+            /* GRID COLUMNS */
+            grid-template-columns: 150px 150px 150px;
+
+            /* Try: 1fr 1fr 1fr */
+            /* Try: repeat(3, 1fr) */
+            /* Try: 200px 1fr 2fr */
+
+            /* GRID ROWS */
+            grid-template-rows: 100px 100px 100px;
+
+            /* Try: repeat(3, 150px) */
+            /* Try: 100px auto 100px */
+
+            /* SPACE BETWEEN ROWS AND COLUMNS */
+            gap: 15px;
+
+            /* Try individual gaps */
+            /* row-gap: 20px; */
+            /* column-gap: 30px; */
+
+            /* ALIGN GRID ITEMS */
+            /* justify-items: center; */
+            /* align-items: center; */
+            /* place-items: center; */
+
+            /* ALIGN COMPLETE GRID INSIDE CONTAINER */
+            /* justify-content: center; */
+            /* align-content: center; */
+            /* place-content: center; */
+
+            /* GRID CONTAINER SIZE */
+            width: 100%;
+            min-height: 450px;
+
+            background: #dbeafe;
+            border: 3px solid #2563eb;
+            padding: 15px;
+        }
+
+        /* CHILD / GRID ITEMS */
+
+        .item {
+            background: #2563eb;
+            color: white;
+
+            display: grid;
+            place-items: center;
+
+            font-size: 24px;
+            font-weight: bold;
+
+            /* ITEM LEVEL PROPERTIES */
+
+            /* justify-self: center; */
+            /* align-self: center; */
+            /* place-self: center; */
+
+            /* grid-column: span 2; */
+            /* grid-row: span 2; */
+        }
+
+        .item:nth-child(1) {
+            background: #dc2626;
+        }
+
+        .item:nth-child(2) {
+            background: #16a34a;
+        }
+
+        .item:nth-child(3) {
+            background: #9333ea;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Grid Playground</h2>
+
+    <div class="container">
+
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+        <div class="item">7</div>
+        <div class="item">8</div>
+        <div class="item">9</div>
+        <div class="item">10</div>
+        <div class="item">11</div>
+        <div class="item">12</div>
+
+    </div>
+
+</body>
+</html>

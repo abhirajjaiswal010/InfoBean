@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+
+        
+      input[required] {
+        border: 2px solid rgb(51, 48, 48);
+      }
+
+      input[type="password"] {
+        background-color: yellow;
+      }
+      a[href^="https"] {
+        color: green;
+      }
+      a[href$=".pdf"] {
+        color: red;
+      }
+      a[href*="github"] {
+        color: blue;
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <form>
+      <input type="text" placeholder="Enter Name" />
+
+      <input type="password" placeholder="Enter Password" />
+
+      <input type="email" placeholder="Enter Email" />
+
+      <input type="text" required />
+
+      <input type="number" disabled />
+
+      <a href="https://google.com">Google</a>
+
+      <a href="https://github.com">GitHub</a>
+
+      <a href="notes.pdf">Download Notes</a>
+    </form>
+  </body>
+</html>

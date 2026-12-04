@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Wireframe</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f1f1f1;
+        }
+
+       
+        .container {
+            display: grid;
+
+            /* 3 columns */
+            grid-template-columns: 200px 1fr 1fr;
+
+            /* 5 rows */
+            grid-template-rows: 80px 50px 250px 150px 70px;
+
+            gap: 10px;
+
+            /* Named layout */
+            grid-template-areas:
+                "header header header"
+                "nav nav nav"
+                "sidebar main main"
+                "sidebar card1 card2"
+                "footer footer footer";
+        }
+
+        .section {
+            background: #d1d5db;
+            border: 2px solid #555;
+            display: grid;
+            place-items: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .header {
+            grid-area: header;
+            background: #93c5fd;
+        }
+
+        .nav {
+            grid-area: nav;
+            background: #a7f3d0;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background: #fcd34d;
+        }
+
+        .main {
+            grid-area: main;
+            background: #c4b5fd;
+        }
+
+        .card1 {
+            grid-area: card1;
+            background: #fca5a5;
+        }
+
+        .card2 {
+            grid-area: card2;
+            background: #fdba74;
+        }
+
+        .footer {
+            grid-area: footer;
+            background: #9ca3af;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="section header">
+            HEADER
+        </header>
+
+        <nav class="section nav">
+            NAVIGATION
+        </nav>
+
+        <aside class="section sidebar">
+            SIDEBAR
+        </aside>
+
+        <main class="section main">
+            MAIN CONTENT
+        </main>
+
+        <section class="section card1">
+            CARD 1
+        </section>
+
+        <section class="section card2">
+            CARD 2
+        </section>
+
+        <footer class="section footer">
+            FOOTER
+        </footer>
+
+    </div>
+
+</body>
+</html>

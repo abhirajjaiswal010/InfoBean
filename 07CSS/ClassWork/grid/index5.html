@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Alignment Playground</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        .container {
+            display: grid;
+
+            
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2);
+
+            gap: 10px;
+            
+
+            justify-items: stretch;
+            align-items: stretch;
+
+            /* Try these too */
+            /* place-items: center; */
+
+            border: 3px solid black;
+            padding: 10px;
+            min-height: 400px;
+        }
+
+        .item {
+            background-color: #C9B5E0;
+            border: 2px solid #7047A3;
+
+            display: grid;
+            place-items: center;
+
+           
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Grid Alignment Playground</h2>
+
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+
+</body>
+</html>

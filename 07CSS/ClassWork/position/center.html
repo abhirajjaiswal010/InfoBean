@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Center Using Position</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            position: relative;
+            background-color: #e2e8f0;
+        }
+
+        .box {
+            width: 200px;
+            height: 120px;
+            background-color: #7c3aed;
+            color: white;
+
+            position: absolute;
+            top: 50%;
+            /* left: 50%; */
+
+            transform: translatey(-50%);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        Centered Box
+    </div>
+
+</body>
+</html>

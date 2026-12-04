@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Playground</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+       
+
+        .container {
+
+            display: grid;
+
+            /* Define columns */
+            grid-template-columns: 100px 100px 100px;
+            /* grid-template-columns: 1fr 1fr 1fr; */
+            /* grid-template-columns: repeat(3, 1fr); */
+            /* grid-template-columns: 200px auto 100px; */
+            
+
+            /* Define rows */
+            grid-template-rows: 100px 100px;
+            /* grid-template-rows: repeat(3, 150px); */
+            /* grid-auto-rows: 120px; */
+
+            /* Gap between rows and columns */
+            gap: 15px;
+            /* row-gap: 30px; */
+            /* column-gap: 30px; */
+
+            /* Grid container dimensions */
+            width: 700px;
+            min-height: 400px;
+
+            /* Horizontal alignment of entire grid */
+            /* justify-content: center; */
+            /* justify-content: start; */
+            /* justify-content: end; */
+            /* justify-content: space-between; */
+            /* justify-content: space-around; */
+            /* justify-content: space-evenly; */
+
+            /* Vertical alignment of entire grid */
+            /* align-content: center; */
+            /* align-content: start; */
+            /* align-content: end; */
+            /* align-content: space-between; */
+            /* align-content: space-around; */
+            /* align-content: space-evenly; */
+
+            /* Alignment of items inside their grid cells */
+            /* justify-items: center; */
+            /* justify-items: start; */
+            /* justify-items: end; */
+            /* justify-items: stretch; */
+
+            /* Vertical alignment of items inside cells */
+            /* align-items: center; */
+            /* align-items: start; */
+            /* align-items: end; */
+            /* align-items: stretch; */
+
+            /* Shortcut for align-items + justify-items */
+            /* place-items: center; */
+
+            /* Shortcut for align-content + justify-content */
+            /* place-content: center; */
+
+            border: 3px solid black;
+            background: #eeeeee;
+        }
+
+        
+
+        .box {
+            background: tomato;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+
+            display: grid;
+            place-items: center;
+
+            /* Control column placement */
+            /* grid-column-start: 1; */
+            /* grid-column-end: 3; */
+            /* grid-column: 1 / 3; */
+            /* grid-column: span 2; */
+
+            /* Control row placement */
+            /* grid-row-start: 1; */
+            /* grid-row-end: 3; */
+            /* grid-row: 1 / 3; */
+            /* grid-row: span 2; */
+
+            /* Align individual item horizontally */
+            /* justify-self: center; */
+            /* justify-self: start; */
+            /* justify-self: end; */
+            /* justify-self: stretch; */
+
+            /* Align individual item vertically */
+            /* align-self: center; */
+            /* align-self: start; */
+            /* align-self: end; */
+            /* align-self: stretch; */
+
+            /* Shortcut for individual item alignment */
+            /* place-self: center; */
+
+            /* Control item order */
+            /* order: 1; */
+        }
+
+        .box:nth-child(even) {
+            background: royalblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Grid Playground</h2>
+
+    <div class="container">
+
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+
+    </div>
+
+</body>
+</html>
