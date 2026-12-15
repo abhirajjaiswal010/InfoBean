@@ -1,0 +1,34 @@
+
+
+
+#carouselExampleIndicators {
+    width: 60%;
+    height: 500px;
+    margin: 20px auto;
+}
+
+#carouselExampleIndicators .carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.navbar{
+        padding-left: 20%;
+        padding-right: 20%;
+        
+}
+
+.container-fuild{
+    padding-left: 20%;
+        padding-right: 20%;
+        
+
+
+}
