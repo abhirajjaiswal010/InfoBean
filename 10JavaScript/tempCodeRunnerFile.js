@@ -1,7 +1,4 @@
-{
-  let y = 10;
-
-  do {
-    console.log("Executed!");
-  } while (y < 5);
+{let user = null;
+let defaultName = "Guest";
+console.log(user ?? defaultName); // "Guest" (because user is null)
 }

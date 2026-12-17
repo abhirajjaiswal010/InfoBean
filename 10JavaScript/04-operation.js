@@ -201,17 +201,20 @@
 // let n1 = 0;
 // console.log(m1 || n1); // 1 (returns the first truthy value, which is m)
 
-//* Nullish coalescing operator (??) => Returns expr1 if it is neither null nor undefined; otherwise, returns expr2
+//? Nullish coalescing operator (??) => Returns expr1 if it is neither null nor undefined; otherwise, returns expr2 , it  is modern JS operator when the left hand OPERAND is either null or undefined .
+
 // Example:
-// let user = null;
-// let defaultName = "Guest";
-// console.log(user ?? defaultName); // "Guest" (because user is null)
+
+{let user = null;
+let defaultName = "Guest";
+console.log(user ?? defaultName); // "Guest" (because user is null)
+}
 
 // let name = "Abhiraj";
 // let noName = undefined;
 // console.log(name ?? "Anonymous"); // "Abhiraj" (because name is not null or undefined)
 
-//* Logical NOT (!) => Returns false if its single operand can be converted to true; otherwise, returns true
+//? Logical NOT (!) => Returns false if its single operand can be converted to true; otherwise, returns true
 // Example:
 // let isActive = false;
 // console.log(!isActive); // true (because isActive is false)
