@@ -4,7 +4,7 @@
 // console.log(+""); //0
 
 //! binary operator
-// operand1 operator operand2
+//? operand1 operator operand2
 //e.g -> 3+4
 
 //!unary operator
@@ -55,28 +55,82 @@
 //* Less than or equal (<=) => Returns true if the left operand is less than or equal to the right operand
 // Examples: var1 <= var2, var2 <= 5
 
-
 //! arihmetic operator
 //* Remainder (%) => Binary operator. Returns the integer remainder of dividing two operands
 // Example: 12 % 5 returns 2
 
 //* Increment (++) => Unary operator. Adds one to its operand
-// Example: 
-// If x is 3, ++x sets x to 4 and returns 4
-// If x is 3, x++ returns 3 and sets x to 4 afterward
+// Example:
+// If x is 3, ++x sets x to 4 and returns 4 --> Pre Increment
+// If x is 3, x++ returns 3 and sets x to 4 afterward --> Post Incremtn
+
+//? Example
+{
+  let a = 10;
+
+  console.log(++a); // 11
+  console.log(a); // 11
+}
+
+{
+  let a = 10;
+
+  console.log(a++); // 10
+  console.log(a); // 11
+}
 
 //* Decrement (--) => Unary operator. Subtracts one from its operand
-// Example: 
-// If x is 3, --x sets x to 2 and returns 2
-// If x is 3, x-- returns 3 and sets x to 2 afterward
+// Example:
+// If x is 3, --x sets x to 2 and returns 2 --> pre decrement
+// If x is 3, x-- returns 3 and sets x to 2 afterward --> post decrement
+{
+  let a = 10;
+
+  console.log(a--); // 10
+  console.log(a); // 11
+}
 
 //* Unary negation (-) => Unary operator. Returns the negation of its operand
 // Example: If x is 3, -x returns -3
 
+//? --  Definition: Unary Negation converts its operand into a number and reverses its sign.
+
+//& Syntax: -value
+
+{
+  console.log(-10); // -10
+  console.log(-"10"); // -10
+  console.log(-"10.5"); // -10.5
+  console.log(-true); // -1
+  console.log(-false); // -0
+  console.log(-null); // -0
+  console.log(-undefined); // NaN
+  console.log(-"hello"); // NaN
+  console.log(-""); // -0
+  console.log(-" "); // -0
+}
+
 //* Unary plus (+) => Unary operator. Attempts to convert the operand to a number if it is not already
+
+//? -- Definition: Unary Plus converts its operand into a number. If the value is already a number, it remains unchanged.
+
+//& Syntax: +value
 // Examples:
 // +"3" returns 3
 // +true returns 1
+
+{
+  console.log(+10); // 10
+  console.log(+"10"); // 10
+  console.log(+"10.5"); // 10.5
+  console.log(+true); // 1
+  console.log(+false); // 0
+  console.log(+null); // 0
+  console.log(+undefined); // NaN
+  console.log(+"hello"); // NaN
+  console.log(+""); // 0
+  console.log(+" "); // 0
+}
 
 //* Exponentiation operator (**) => Calculates the base to the exponent power (base^exponent)
 // Examples:
@@ -86,7 +140,7 @@
 //!bitwise operator
 
 //* Bitwise AND (&) => Returns a one in each bit position where both operands have ones
-// Example: 
+// Example:
 // let a = 5; // binary: 0101
 // let b = 3; // binary: 0011
 // console.log(a & b); // 1 (binary: 0001)
@@ -126,10 +180,9 @@
 // let m = 2; // shift by 2
 // console.log(l >>> m); // 1073741822 (binary: 00111111111111111111111111111110)
 
-
 //!logical operator
 //* Logical AND (&&) => Returns expr1 if it can be converted to false; otherwise, returns expr2
-// Example: 
+// Example:
 // let a1 = true;
 // let b1 = false;
 // console.log(a1 && b1); // false (because b is false)
@@ -166,17 +219,11 @@
 // let isOnline = true;
 // console.log(!isOnline); // false (because isOnline is true)
 
-
 //todo
-console.log(null>0);
-console.log(null>=0)
-console.log(null==0);
+console.log(null > 0);
+console.log(null >= 0);
+console.log(null == 0);
 
-console.log(undefined==0);
-console.log(undefined>0);
-console.log(undefined<0);
-
-
-
-
-
+console.log(undefined == 0);
+console.log(undefined > 0);
+console.log(undefined < 0);
