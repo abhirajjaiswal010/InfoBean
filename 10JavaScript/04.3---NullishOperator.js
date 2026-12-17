@@ -1,4 +1,3 @@
-
 /*
 ========================================================
        NULLISH COALESCING OPERATOR (??) IN JAVASCRIPT
@@ -20,10 +19,10 @@ In simple words:
 If a value is null or undefined, provide a default value.
 
 
-2. SYNTAX
+? 2. SYNTAX
 --------------------------------------------------------
 
-let result = value ?? defaultValue;
+& let result = value ?? defaultValue;
 
 Example:
 
@@ -37,7 +36,7 @@ OUTPUT:
 Guest
 
 
-3. PROPERTIES / FEATURES
+? 3. PROPERTIES / FEATURES
 --------------------------------------------------------
 
 1. It is represented by ??.
@@ -77,7 +76,6 @@ console.log(a ?? 100);
 
 // OUTPUT: 100
 
-
 // Example 2: undefined
 
 let b = undefined;
@@ -85,7 +83,6 @@ let b = undefined;
 console.log(b ?? 200);
 
 // OUTPUT: 200
-
 
 // Example 3: Normal value
 
@@ -95,7 +92,6 @@ console.log(c ?? 300);
 
 // OUTPUT: 50
 
-
 // Example 4: Zero
 
 let d = 0;
@@ -103,7 +99,6 @@ let d = 0;
 console.log(d ?? 100);
 
 // OUTPUT: 0
-
 
 // Example 5: False
 
@@ -113,7 +108,6 @@ console.log(e ?? true);
 
 // OUTPUT: false
 
-
 // Example 6: Empty String
 
 let f = "";
@@ -121,7 +115,6 @@ let f = "";
 console.log(f ?? "Hello");
 
 // OUTPUT: ""
-
 
 /*
 5. NULLISH (??) VS OR (||) OPERATOR
@@ -146,7 +139,6 @@ console.log(value ?? 10);
 console.log(value || 10);
 
 // OUTPUT: 10
-
 
 /*
 COMPARISON TABLE
@@ -184,7 +176,6 @@ console.log(username);
 
 // OUTPUT: Guest
 
-
 // Example 2:
 
 let age = 0;
@@ -194,7 +185,6 @@ age ??= 18;
 console.log(age);
 
 // OUTPUT: 0
-
 
 /*
 7. SHORT-CIRCUIT EVALUATION
@@ -219,7 +209,6 @@ The right-hand expression is skipped because
 name is neither null nor undefined.
 */
 
-
 /*
 8. CHAINING NULLISH OPERATORS
 --------------------------------------------------------
@@ -240,14 +229,12 @@ console.log(output);
 
 // OUTPUT: JavaScript
 
-
-/*
-9. NULLISH OPERATOR WITH FUNCTION
+/*  9. NULLISH OPERATOR WITH FUNCTION 
 --------------------------------------------------------
 */
 
 function getUsername() {
-    return null;
+  return null;
 }
 
 let user = getUsername() ?? "Guest";
@@ -256,15 +243,14 @@ console.log(user);
 
 // OUTPUT: Guest
 
-
 /*
 10. NULLISH OPERATOR WITH OBJECT PROPERTIES
 --------------------------------------------------------
 */
 
 let student = {
-    name: "Abhiraj",
-    age: null
+  name: "Abhiraj",
+  age: null,
 };
 
 let studentAge = student.age ?? 18;
@@ -272,7 +258,6 @@ let studentAge = student.age ?? 18;
 console.log(studentAge);
 
 // OUTPUT: 18
-
 
 /*
 11. NULLISH OPERATOR WITH ARRAYS
@@ -286,7 +271,6 @@ let secondValue = numbers[1] ?? 0;
 console.log(secondValue);
 
 // OUTPUT: 0
-
 
 /*
 12. IMPORTANT RULE: MIXING WITH && AND ||
@@ -309,7 +293,6 @@ let ans1 = (null ?? false) || true;
 console.log(ans1);
 
 // OUTPUT: true
-
 
 /*
 13. ADVANCED INTERVIEW POINTS
