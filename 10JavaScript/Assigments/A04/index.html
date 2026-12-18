@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Digit Practice</title>
+</head>
+<body>
+    <h1>JavaScript Digit Practice</h1>
+    <p>5 Digit Programming Questions</p>
+
+    <div id="questions"></div>
+
+    <a href="question.txt">View All Questions</a>
+
+    <script>
+        const files = [
+            "1_digit_product_analyzer.js",
+            "2_digit_order_break_analyzer.js",
+            "3_zero_detection_early_termination.js",
+            "4_digit_gap_consistency_checker.js",
+            "5_digit_alternating_sum.js"
+        ];
+
+        const container = document.getElementById("questions");
+
+        files.forEach((file, index) => {
+            const link = document.createElement("a");
+            link.href = file;
+            link.textContent = `${index + 1}. ${file}`;
+            link.style.display = "block";
+            link.style.margin = "12px 0";
+            container.appendChild(link);
+        });
+    </script>
+</body>
+</html>
