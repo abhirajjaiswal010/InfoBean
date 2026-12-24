@@ -16,6 +16,7 @@ Unlike a function declaration, a function
 expression is not fully hoisted.
 
 
+
 2. SYNTAX
 ----------
 
@@ -263,3 +264,14 @@ Q6. What is the main difference between
                     END
 ====================================================
 */
+
+
+{
+    add()
+
+    const add=function add(){
+        console.log(2+63);
+        
+    }
+    //output ---> error 
+}

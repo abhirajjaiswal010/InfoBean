@@ -1,4 +1,3 @@
-
 /*
 ====================================================
                  JAVASCRIPT ARROW FUNCTION
@@ -31,7 +30,7 @@ functionName();
 */
 
 const greet = () => {
-    console.log("Hello Abhiraj!");
+  console.log("Hello Abhiraj!");
 };
 
 greet();
@@ -39,14 +38,13 @@ greet();
 // Output:
 // Hello Abhiraj!
 
-
 /*
 4. ARROW FUNCTION WITH PARAMETERS
 -----------------------------------
 */
 
 const add = (a, b) => {
-    console.log(a + b);
+  console.log(a + b);
 };
 
 add(10, 20);
@@ -54,21 +52,19 @@ add(10, 20);
 // Output:
 // 30
 
-
 /*
 5. ARROW FUNCTION WITH RETURN
 ------------------------------
 */
 
 const multiply = (a, b) => {
-    return a * b;
+  return a * b;
 };
 
 console.log(multiply(5, 4));
 
 // Output:
 // 20
-
 
 /*
 6. IMPLICIT RETURN
@@ -80,13 +76,12 @@ and the return keyword.
 This is called implicit return.
 */
 
-const square = num => num * num;
+const square = (num) => num * num;
 
 console.log(square(5));
 
 // Output:
 // 25
-
 
 /*
 7. SINGLE PARAMETER
@@ -95,13 +90,12 @@ Parentheses are optional for a single
 parameter.
 */
 
-const double = num => num * 2;
+const double = (num) => num * 2;
 
 console.log(double(10));
 
 // Output:
 // 20
-
 
 /*
 8. ZERO PARAMETERS
@@ -117,7 +111,6 @@ console.log(message());
 // Output:
 // Welcome to JavaScript
 
-
 /*
 9. MULTIPLE PARAMETERS
 ------------------------
@@ -132,7 +125,6 @@ console.log(subtract(20, 5));
 // Output:
 // 15
 
-
 /*
 10. RETURNING AN OBJECT
 -------------------------
@@ -141,16 +133,21 @@ return it implicitly.
 */
 
 const getStudent = () => ({
-    name: "Abhiraj",
-    age: 21,
-    course: "B.Tech"
+  name: "Abhiraj",
+  age: 21,
+  course: "B.Tech",
 });
 
-console.log(getStudent());
+console.table(getStudent());
 
 // Output:
-// { name: 'Abhiraj', age: 21, course: 'B.Tech' }
-
+// ┌─────────┬───────────┐
+// │ (index) │ Values    │
+// ├─────────┼───────────┤
+// │ name    │ 'Abhiraj' │
+// │ age     │ 21        │
+// │ course  │ 'B.Tech'  │
+// └─────────┴───────────┘
 
 /*
 11. ARROW FUNCTION WITH ARRAY METHODS
@@ -160,25 +157,23 @@ console.log(getStudent());
 let numbers = [1, 2, 3, 4, 5];
 
 // map()
-let doubled = numbers.map(num => num * 2);
+let doubled = numbers.map((num) => num * 2);
 
 console.log(doubled);
 
 // Output:
 // [2, 4, 6, 8, 10]
 
-
 // filter()
-let evenNumbers = numbers.filter(num => num % 2 === 0);
+let evenNumbers = numbers.filter((num) => num % 2 === 0);
 
 console.log(evenNumbers);
 
 // Output:
 // [2, 4]
 
-
 // forEach()
-numbers.forEach(num => console.log(num));
+numbers.forEach((num) => console.log(num));
 
 // Output:
 // 1
@@ -187,14 +182,13 @@ numbers.forEach(num => console.log(num));
 // 4
 // 5
 
-
 /*
 12. ARROW FUNCTION WITH CALLBACK
 ----------------------------------
 */
 
 const calculate = (a, b, operation) => {
-    return operation(a, b);
+  return operation(a, b);
 };
 
 const result = calculate(10, 5, (x, y) => x + y);
@@ -203,7 +197,6 @@ console.log(result);
 
 // Output:
 // 15
-
 
 /*
 13. LEXICAL THIS
@@ -215,22 +208,21 @@ They inherit 'this' from their surrounding
 */
 
 const student = {
-    name: "Abhiraj",
+  name: "Abhiraj",
 
-    showName() {
-        const display = () => {
-            console.log(this.name);
-        };
+  showName() {
+    const display = () => {
+      console.log(this.name);
+    };
 
-        display();
-    }
+    display();
+  },
 };
 
 student.showName();
 
 // Output:
 // Abhiraj
-
 
 /*
 14. ARROW FUNCTION VS NORMAL FUNCTION
@@ -247,7 +239,6 @@ Arrow Function:
 - Does not have its own arguments object.
 */
 
-
 /*
 15. ARROW FUNCTION CANNOT BE USED WITH new
 --------------------------------------------
@@ -259,7 +250,6 @@ Arrow Function:
 
 // let p = new Person("Raj");
 // TypeError: Person is not a constructor
-
 
 /*
 16. IMPORTANT PROPERTIES
@@ -306,3 +296,32 @@ Q7. Can we return an object implicitly?
                     END
 ====================================================
 */
+//class work 
+{
+  const add = (a, b) => {
+    return a + b;
+  };
+
+  console.log(add(10, 20));
+}
+
+//-------------------
+
+{
+  let len = (s) => s.length;
+
+  console.log(len("abhiraj"));
+}
+
+//-------------------
+{
+  let calc = (a, b) => {
+    let sum = a + b;
+    let product = a * b;
+    console.log("sum is ", sum);
+    return product;
+  };
+
+  console.log(calc(10,20))
+}
+//-------------------

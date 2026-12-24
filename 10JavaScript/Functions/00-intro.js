@@ -1,4 +1,3 @@
-
 /*
 ====================================================
           JAVASCRIPT FUNCTION INTRODUCTION
@@ -37,7 +36,7 @@ functionName(); // Function call
 */
 
 function greet() {
-    console.log("Hello Abhiraj!");
+  console.log("Hello Abhiraj!");
 }
 
 // Function call
@@ -45,7 +44,6 @@ greet();
 
 // Output:
 // Hello Abhiraj!
-
 
 /*
 4. FUNCTION WITHOUT CALLING
@@ -56,11 +54,10 @@ The function executes only when it is called.
 */
 
 function welcome() {
-    console.log("Welcome to JavaScript");
+  console.log("Welcome to JavaScript");
 }
 
 // No output because function is not called.
-
 
 /*
 5. FUNCTION CALL MULTIPLE TIMES
@@ -69,7 +66,7 @@ A function can be called multiple times.
 */
 
 function sayHello() {
-    console.log("Hello Buddy!");
+  console.log("Hello Buddy!");
 }
 
 sayHello();
@@ -80,7 +77,6 @@ sayHello();
 // Hello Buddy!
 // Hello Buddy!
 // Hello Buddy!
-
 
 /*
 6. FUNCTION WITH PARAMETERS
@@ -90,7 +86,7 @@ the function definition.
 */
 
 function greetUser(name) {
-    console.log("Hello " + name);
+  console.log("Hello " + name);
 }
 
 greetUser("Abhiraj");
@@ -100,7 +96,6 @@ greetUser("Rahul");
 // Hello Abhiraj
 // Hello Rahul
 
-
 /*
 7. FUNCTION WITH RETURN
 -------------------------
@@ -109,7 +104,7 @@ to the place where the function was called.
 */
 
 function add() {
-    return 10 + 20;
+  return 10 + 20;
 }
 
 let result = add();
@@ -119,6 +114,36 @@ console.log(result);
 // Output:
 // 30
 
+// ##### Function with Object
+{
+  function getStudent() {
+    return {
+      name: "Abhiraj",
+      age: 21,
+      course: "B.Tech CSE",
+      isPlaced: false,
+    };
+  }
+
+  let student = getStudent();
+
+  console.table(student);
+  console.log(student.name);
+  console.log(student.age);
+  console.log(student.course);
+
+  /* Output    
+  {
+  name: "Abhiraj",
+  age: 21,
+  course: "B.Tech CSE",
+  isPlaced: false
+}
+
+Abhiraj
+21
+B.Tech CSE */
+}
 
 /*
 8. FUNCTION WITH PARAMETERS AND RETURN
@@ -126,7 +151,7 @@ console.log(result);
 */
 
 function multiply(a, b) {
-    return a * b;
+  return a * b;
 }
 
 let answer = multiply(5, 4);
@@ -136,7 +161,6 @@ console.log(answer);
 // Output:
 // 20
 
-
 /*
 9. FUNCTION WITHOUT RETURN
 ----------------------------
@@ -145,7 +169,7 @@ a value, JavaScript returns undefined.
 */
 
 function showMessage() {
-    console.log("Learning Functions");
+  console.log("Learning Functions");
 }
 
 let output = showMessage();
@@ -156,7 +180,6 @@ console.log(output);
 // Learning Functions
 // undefined
 
-
 /*
 10. FUNCTION WITH CONDITIONAL LOGIC
 -------------------------------------
@@ -165,11 +188,11 @@ perform different tasks.
 */
 
 function checkAge(age) {
-    if (age >= 18) {
-        console.log("Eligible to vote");
-    } else {
-        console.log("Not eligible to vote");
-    }
+  if (age >= 18) {
+    console.log("Eligible to vote");
+  } else {
+    console.log("Not eligible to vote");
+  }
 }
 
 checkAge(21);
@@ -178,7 +201,6 @@ checkAge(15);
 // Output:
 // Eligible to vote
 // Not eligible to vote
-
 
 /*
 ?  11. FUNCTION EXECUTION FLOW
@@ -235,3 +257,6 @@ Q6. What is the difference between console.log()
                     END
 ====================================================
 */
+
+
+// Type of Function

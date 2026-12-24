@@ -1,4 +1,3 @@
-
 /*
 ====================================================
                JAVASCRIPT CALLBACK FUNCTION
@@ -31,13 +30,13 @@ mainFunction(callbackFunction);
 */
 
 function greet(callback) {
-    console.log("Hello!");
+  console.log("Hello!");
 
-    callback();
+  callback();
 }
 
 function sayWelcome() {
-    console.log("Welcome to JavaScript!");
+  console.log("Welcome to JavaScript!");
 }
 
 greet(sayWelcome);
@@ -46,7 +45,6 @@ greet(sayWelcome);
 // Hello!
 // Welcome to JavaScript!
 
-
 /*
 4. ANONYMOUS FUNCTION AS CALLBACK
 ----------------------------------
@@ -54,18 +52,17 @@ We can pass an anonymous function directly.
 */
 
 function process(callback) {
-    console.log("Processing...");
-    callback();
+  console.log("Processing...");
+  callback();
 }
 
 process(function () {
-    console.log("Process Completed!");
+  console.log("Process Completed!");
 });
 
 // Output:
 // Processing...
 // Process Completed!
-
 
 /*
 5. ARROW FUNCTION AS CALLBACK
@@ -73,8 +70,8 @@ process(function () {
 */
 
 function calculate(a, b, callback) {
-    let result = callback(a, b);
-    console.log(result);
+  let result = callback(a, b);
+  console.log(result);
 }
 
 calculate(10, 5, (x, y) => x + y);
@@ -84,7 +81,6 @@ calculate(10, 5, (x, y) => x * y);
 // 15
 // 50
 
-
 /*
 6. CALLBACK WITH PARAMETERS
 ------------------------------
@@ -93,15 +89,15 @@ to the callback function.
 */
 
 function introduce(callback) {
-    let name = "Abhiraj";
-    let age = 21;
+  let name = "Abhiraj";
+  let age = 21;
 
-    callback(name, age);
+  callback(name, age);
 }
 
 function display(name, age) {
-    console.log("Name:", name);
-    console.log("Age:", age);
+  console.log("Name:", name);
+  console.log("Age:", age);
 }
 
 introduce(display);
@@ -109,7 +105,6 @@ introduce(display);
 // Output:
 // Name: Abhiraj
 // Age: 21
-
 
 /*
 7. CALLBACK WITH ARRAY forEach()
@@ -121,14 +116,13 @@ and executes it for each array element.
 let numbers = [10, 20, 30];
 
 numbers.forEach(function (num) {
-    console.log(num);
+  console.log(num);
 });
 
 // Output:
 // 10
 // 20
 // 30
-
 
 /*
 8. CALLBACK WITH map()
@@ -140,14 +134,13 @@ and creates a new array.
 let values = [1, 2, 3, 4];
 
 let doubled = values.map(function (num) {
-    return num * 2;
+  return num * 2;
 });
 
 console.log(doubled);
 
 // Output:
 // [2, 4, 6, 8]
-
 
 /*
 9. CALLBACK WITH filter()
@@ -159,14 +152,13 @@ which elements should be included.
 let marks = [35, 80, 45, 90, 25];
 
 let passed = marks.filter(function (mark) {
-    return mark >= 40;
+  return mark >= 40;
 });
 
 console.log(passed);
 
 // Output:
 // [80, 45, 90]
-
 
 /*
 10. SYNCHRONOUS CALLBACK
@@ -176,13 +168,13 @@ during the execution of the receiving function.
 */
 
 function first(callback) {
-    console.log("First");
-    callback();
-    console.log("Third");
+  console.log("First");
+  callback();
+  console.log("Third");
 }
 
 function second() {
-    console.log("Second");
+  console.log("Second");
 }
 
 first(second);
@@ -191,7 +183,6 @@ first(second);
 // First
 // Second
 // Third
-
 
 /*
 11. ASYNCHRONOUS CALLBACK
@@ -203,7 +194,7 @@ after an asynchronous operation completes.
 console.log("Start");
 
 setTimeout(function () {
-    console.log("Callback Executed");
+  console.log("Callback Executed");
 }, 2000);
 
 console.log("End");
@@ -212,7 +203,6 @@ console.log("End");
 // Start
 // End
 // Callback Executed (after approximately 2 seconds)
-
 
 /*
 12. CALLBACK HELL
@@ -226,32 +216,32 @@ It makes code difficult to read and maintain.
 // Example:
 
 function stepOne(callback) {
-    setTimeout(() => {
-        console.log("Step One");
-        callback();
-    }, 500);
+  setTimeout(() => {
+    console.log("Step One");
+    callback();
+  }, 500);
 }
 
 function stepTwo(callback) {
-    setTimeout(() => {
-        console.log("Step Two");
-        callback();
-    }, 500);
+  setTimeout(() => {
+    console.log("Step Two");
+    callback();
+  }, 500);
 }
 
 function stepThree(callback) {
-    setTimeout(() => {
-        console.log("Step Three");
-        callback();
-    }, 500);
+  setTimeout(() => {
+    console.log("Step Three");
+    callback();
+  }, 500);
 }
 
 stepOne(() => {
-    stepTwo(() => {
-        stepThree(() => {
-            console.log("All Steps Completed");
-        });
+  stepTwo(() => {
+    stepThree(() => {
+      console.log("All Steps Completed");
     });
+  });
 });
 
 // Output:
@@ -259,7 +249,6 @@ stepOne(() => {
 // Step Two
 // Step Three
 // All Steps Completed
-
 
 /*
 13. CALLBACK ERROR HANDLING
@@ -271,24 +260,23 @@ The first argument represents an error.
 */
 
 function getData(callback) {
-    let error = null;
-    let data = "User Data";
+  let error = null;
+  let data = "User Data";
 
-    callback(error, data);
+  callback(error, data);
 }
 
 getData(function (error, result) {
-    if (error) {
-        console.log("Error:", error);
-        return;
-    }
+  if (error) {
+    console.log("Error:", error);
+    return;
+  }
 
-    console.log("Result:", result);
+  console.log("Result:", result);
 });
 
 // Output:
 // Result: User Data
-
 
 /*
 14. IMPORTANT PROPERTIES
@@ -342,3 +330,32 @@ Q7. What is the difference between passing
                     END
 ====================================================
 */
+
+{
+  function calculator(a, b, operation) {
+    return operation(a, b);
+  }
+
+  // Callback functions
+  function add(a, b) {
+    return a + b;
+  }
+
+  function subtract(a, b) {
+    return a - b;
+  }
+
+  function multiply(a, b) {
+    return a * b;
+  }
+
+  function divide(a, b) {
+    return a / b;
+  }
+
+  // Function calls
+  console.log("Addition:", calculator(10, 5, add));
+  console.log("Subtraction:", calculator(10, 5, subtract));
+  console.log("Multiplication:", calculator(10, 5, multiply));
+  console.log("Division:", calculator(10, 5, divide));
+}

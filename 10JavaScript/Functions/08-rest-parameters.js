@@ -16,6 +16,7 @@ They use three dots (...).
 Introduced in ES6 (2015).
 
 
+
 2. SYNTAX
 ----------
 
@@ -284,3 +285,16 @@ Q8. What is the difference between rest
                     END
 ====================================================
 */
+
+
+{
+    function display(){
+        console.log(arguments);
+        console.log(arguments[0]);
+        console.log(arguments[1]);
+        
+    }
+
+    display("deepika",30,"java","indore")
+
+}

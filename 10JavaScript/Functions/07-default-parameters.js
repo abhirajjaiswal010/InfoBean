@@ -1,4 +1,3 @@
-
 /*
 ====================================================
              JAVASCRIPT DEFAULT PARAMETERS
@@ -13,7 +12,9 @@ values to function parameters.
 If an argument is missing or undefined,
 JavaScript uses the default value.
 
-Introduced in ES6 (2015).
+Introduced in ES6 (2015).an agruement is omitted or explictly define as undefine
+
+Specify value that sould used when 
 
 
 2. SYNTAX
@@ -29,7 +30,7 @@ function functionName(parameter = defaultValue) {
 */
 
 function greet(name = "Guest") {
-    console.log("Hello " + name);
+  console.log("Hello " + name);
 }
 
 greet("Abhiraj");
@@ -39,14 +40,13 @@ greet();
 // Hello Abhiraj
 // Hello Guest
 
-
 /*
 4. DEFAULT PARAMETERS WITH MULTIPLE PARAMETERS
 ------------------------------------------------
 */
 
 function introduce(name = "Guest", age = 18) {
-    console.log(name, age);
+  console.log(name, age);
 }
 
 introduce("Abhiraj", 21);
@@ -58,7 +58,6 @@ introduce();
 // Rahul 18
 // Guest 18
 
-
 /*
 5. PASSING UNDEFINED
 ---------------------
@@ -66,14 +65,13 @@ Passing undefined activates the default value.
 */
 
 function welcome(name = "Guest") {
-    console.log(name);
+  console.log(name);
 }
 
 welcome(undefined);
 
 // Output:
 // Guest
-
 
 /*
 6. PASSING NULL
@@ -85,14 +83,13 @@ is missing or undefined.
 */
 
 function showName(name = "Guest") {
-    console.log(name);
+  console.log(name);
 }
 
 showName(null);
 
 // Output:
 // null
-
 
 /*
 7. PASSING ZERO, FALSE AND EMPTY STRING
@@ -102,7 +99,7 @@ are NOT used.
 */
 
 function display(value = 100) {
-    console.log(value);
+  console.log(value);
 }
 
 display(0);
@@ -114,7 +111,6 @@ display("");
 // false
 // (empty string)
 
-
 /*
 8. DEFAULT PARAMETER WITH EXPRESSION
 --------------------------------------
@@ -122,14 +118,13 @@ Default values can contain expressions.
 */
 
 function calculate(a, b = 10 + 5) {
-    return a + b;
+  return a + b;
 }
 
 console.log(calculate(20));
 
 // Output:
 // 35
-
 
 /*
 9. DEFAULT PARAMETER USING ANOTHER PARAMETER
@@ -139,7 +134,7 @@ in its default expression.
 */
 
 function calculateTotal(price, quantity = 2, total = price * quantity) {
-    return total;
+  return total;
 }
 
 console.log(calculateTotal(100));
@@ -149,7 +144,6 @@ console.log(calculateTotal(100, 3));
 // 200
 // 300
 
-
 /*
 10. DEFAULT PARAMETER WITH FUNCTION CALL
 ------------------------------------------
@@ -157,11 +151,11 @@ A function can be called as a default value.
 */
 
 function getDefaultName() {
-    return "Guest";
+  return "Guest";
 }
 
 function greetUser(name = getDefaultName()) {
-    console.log("Welcome " + name);
+  console.log("Welcome " + name);
 }
 
 greetUser();
@@ -171,7 +165,6 @@ greetUser("Abhiraj");
 // Welcome Guest
 // Welcome Abhiraj
 
-
 /*
 11. DEFAULT PARAMETERS AND POSITION
 -------------------------------------
@@ -180,7 +173,7 @@ to their positions.
 */
 
 function student(name = "Guest", age = 18) {
-    console.log(name, age);
+  console.log(name, age);
 }
 
 student(undefined, 21);
@@ -188,14 +181,13 @@ student(undefined, 21);
 // Output:
 // Guest 21
 
-
 /*
 12. DEFAULT PARAMETERS WITH ARROW FUNCTIONS
 ---------------------------------------------
 */
 
 const add = (a = 10, b = 20) => {
-    return a + b;
+  return a + b;
 };
 
 console.log(add());
@@ -207,7 +199,6 @@ console.log(add(5, 15));
 // 25
 // 20
 
-
 /*
 13. DEFAULT PARAMETERS VS OR (||)
 -----------------------------------
@@ -218,7 +209,7 @@ The || operator activates for all falsy values.
 */
 
 function test(value = 100) {
-    console.log(value);
+  console.log(value);
 }
 
 test(0);
@@ -230,7 +221,6 @@ console.log(0 || 100);
 
 // Output:
 // 100
-
 
 /*
 14. IMPORTANT PROPERTIES
