@@ -1,13 +1,5 @@
-{
-    
-let student = {
-    name: "Abhiraj",
-    subjects: ["Java", "Python", "JavaScript"]
-};
+let original = [10, 20, 30];
 
-console.log(student?.subjects?.[0]);
-console.log(student?.subjects?.[1]);
-console.log(student?.subjects?.[2]);
-console.log(student?.subjects?.[5]);
+let copy = [...original];
 
-}
+console.log(copy);

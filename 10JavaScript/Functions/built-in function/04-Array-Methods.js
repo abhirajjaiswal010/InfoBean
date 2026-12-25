@@ -128,6 +128,10 @@ colors.splice(1, 1, "yellow");
 
 console.log(colors); // ["red", "yellow", "green"]
 
+//* Properties of Splice()
+
+
+
 
 // ====================================================
 // 10. concat()

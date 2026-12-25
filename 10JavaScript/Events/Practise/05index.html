@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      font-family: "Montserrat";
+      box-sizing: border-box;
+    }
+
+    #main {
+      background-color: #222;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #head {
+      font-size: 15em;
+      color: #666;
+      font-weight: 200;
+      user-select: none;
+    }
+    input {
+      display: none;
+    }
+    #uploadbtn {
+      padding: 20px 15px;
+      min-width: 200px;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    #uploadbtn:hover {
+      background-color: #dddddd;
+      transform: scale(1.1);
+      transition: all 0.3s ease-in-out;
+    }
+  </style>
+
+  <body>
+    <div id="main">
+      <input type="file" id="fileinput" />
+
+      <button id="uploadbtn">
+        <i class="fa-solid fa-upload"></i>
+        <span>Upload File</span>
+      </button>
+    </div>
+  </body>
+
+  <script>
+    let upload_Btn = document.querySelector("#uploadbtn");
+    let file_Input = document.querySelector("#fileinput");
+
+    let msg = document.querySelector("span");
+    let icon = document.querySelector("i");
+
+    upload_Btn.addEventListener("click", () => {
+      file_Input.click();
+    });
+
+    file_Input.addEventListener("change", (e) => {
+      // console.log(e.target.files[0].name)
+
+      msg.innerText = e.target.files[0].name;
+      icon.className = "fa-solid fa-file-circle-check";
+      upload_Btn.style.backgroundColor = "#93D486";
+    });
+  </script>
+</html>

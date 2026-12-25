@@ -32,7 +32,7 @@ document.getElementById("idName");
 PROPERTIES:
 - Selects an element by ID.
 - Returns a single HTML element.
-- Returns null if no matching ID exists.
+- Returns null if no matching ID exists. ya koi error nhi it null
 - ID is generally expected to be unique.
 
 OUTPUT:
@@ -65,7 +65,7 @@ PROPERTIES:
 - Returns an HTMLCollection.
 - HTMLCollection is LIVE.
 - Access elements using index.
-- Does not directly support forEach().
+- Does not directly support forEach(). HOF
 
 OUTPUT:
 HTMLCollection.

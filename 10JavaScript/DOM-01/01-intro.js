@@ -1,14 +1,14 @@
 
 /*
 ========================================================
-                JAVASCRIPT DOM NOTES 
-                1. document object model - browser define karta hai
-                2. document object manipulation - jo hum kar rhe
+             *   JAVASCRIPT DOM NOTES 
+               ? 1. document object model - browser define karta hai
+               ? 2. document object manipulation - jo hum kar rhe
 ========================================================
 */
 
 // ======================================================
-// 1. WHAT IS DOM?
+// *1. WHAT IS DOM?
 // ======================================================
 
 /*
